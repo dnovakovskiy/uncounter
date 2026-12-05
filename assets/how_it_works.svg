@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 340" width="1120" height="340" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#131a26"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrowAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2dd4bf"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="340" rx="16" fill="url(#bg)" stroke="#243044" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="32" y="38" fill="#f8fafc" font-size="16" font-weight="700" letter-spacing="0.4">HOW UNCOUNTER WORKS — ZERO PASSWORDS, FOUR LIVE FEEDS, HUMAN-GATED CHECKOUT</text>
+  <rect x="32" y="48" width="1056" height="2" rx="1" fill="url(#accent)" opacity="0.55"/>
+
+  <!-- Step 1: Inputs -->
+  <rect x="32" y="72" width="220" height="236" rx="12" fill="#161f2e" stroke="#2d3b52" stroke-width="1.2"/>
+  <text x="48" y="98" fill="#2dd4bf" font-size="11" font-weight="700" letter-spacing="1">1. ZERO-LOGIN CONTEXT</text>
+  <rect x="48" y="112" width="188" height="44" rx="8" fill="#0f1622" stroke="#334155"/>
+  <text x="60" y="131" fill="#e2e8f0" font-size="12" font-weight="600">Flights &amp; Buffers</text>
+  <text x="60" y="147" fill="#94a3b8" font-size="10.5">Chat or native Gmail/Cal plugin</text>
+
+  <rect x="48" y="166" width="188" height="58" rx="8" fill="#0f1622" stroke="#334155"/>
+  <text x="60" y="185" fill="#e2e8f0" font-size="12" font-weight="600">Local Config (~/.uncounter)</text>
+  <text x="60" y="201" fill="#94a3b8" font-size="10.5">EUR/COR, Flying Blue tier,</text>
+  <text x="60" y="215" fill="#94a3b8" font-size="10.5">AWD, CDP, Contract, Sixt tier</text>
+
+  <rect x="48" y="234" width="188" height="58" rx="8" fill="#1c1917" stroke="#b45309"/>
+  <text x="60" y="253" fill="#fbbf24" font-size="11.5" font-weight="700">Zero Secrets Stored</text>
+  <text x="60" y="269" fill="#d6d3d1" font-size="10.5">No passwords, no OTP hacks,</text>
+  <text x="60" y="283" fill="#d6d3d1" font-size="10.5">no card numbers ever in chat</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="252" y1="190" x2="288" y2="190" stroke="#2dd4bf" stroke-width="2" marker-end="url(#arrowAccent)"/>
+
+  <!-- Step 2: 4 Parallel Feeds -->
+  <rect x="294" y="72" width="256" height="236" rx="12" fill="#161f2e" stroke="#2d3b52" stroke-width="1.2"/>
+  <text x="310" y="98" fill="#f59e0b" font-size="11" font-weight="700" letter-spacing="1">2. 4 PARALLEL LIVE FEEDS (~7s)</text>
+
+  <rect x="310" y="112" width="224" height="40" rx="8" fill="#1f1712" stroke="#f97316"/>
+  <text x="322" y="130" fill="#fed7aa" font-size="12" font-weight="700">Sixt Direct gRPC API</text>
+  <text x="322" y="144" fill="#fdba74" font-size="10">CDN + SIXT ONE app-discount steer</text>
+
+  <rect x="310" y="160" width="224" height="40" rx="8" fill="#231317" stroke="#ef4444"/>
+  <text x="322" y="178" fill="#fecaca" font-size="12" font-weight="700">Avis × Flying Blue Direct</text>
+  <text x="322" y="192" fill="#fca5a5" font-size="10">Live AWD (F982700–F983000) + COR</text>
+
+  <rect x="310" y="208" width="224" height="40" rx="8" fill="#10211c" stroke="#10b981"/>
+  <text x="322" y="226" fill="#a7f3d0" font-size="12" font-weight="700">AutoEurope.eu Live Feed</text>
+  <text x="322" y="240" fill="#6ee7b7" font-size="10">CDW Inclusive + Zero-Excess Refund</text>
+
+  <rect x="310" y="256" width="224" height="40" rx="8" fill="#1e1b10" stroke="#eab308"/>
+  <text x="322" y="274" fill="#fef08a" font-size="12" font-weight="700">Kayak Full-Feed (400 offers)</text>
+  <text x="322" y="288" fill="#fde047" font-size="10">Avis, Hertz, Europcar, Keddy, Budget...</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="550" y1="190" x2="586" y2="190" stroke="#2dd4bf" stroke-width="2" marker-end="url(#arrowAccent)"/>
+
+  <!-- Step 3: Arbitrage Brain -->
+  <rect x="592" y="72" width="226" height="236" rx="12" fill="#161f2e" stroke="#2d3b52" stroke-width="1.2"/>
+  <text x="608" y="98" fill="#38bdf8" font-size="11" font-weight="700" letter-spacing="1">3. ARBITRAGE &amp; TRAPS</text>
+
+  <rect x="608" y="114" width="194" height="42" rx="8" fill="#0f1622" stroke="#334155"/>
+  <text x="620" y="132" fill="#e2e8f0" font-size="11.5" font-weight="600">24-Hour Clock Detector</text>
+  <text x="620" y="147" fill="#94a3b8" font-size="10">Flags +1–4h extra-day spillovers</text>
+
+  <rect x="608" y="164" width="194" height="42" rx="8" fill="#0f1622" stroke="#334155"/>
+  <text x="620" y="182" fill="#e2e8f0" font-size="11.5" font-weight="600">Model-Aware Filter</text>
+  <text x="620" y="197" fill="#94a3b8" font-size="10">Finds Hilux / Frontier hidden in SUVs</text>
+
+  <rect x="608" y="214" width="194" height="42" rx="8" fill="#0f1622" stroke="#334155"/>
+  <text x="620" y="232" fill="#e2e8f0" font-size="11.5" font-weight="600">CDW &amp; Direct vs Broker</text>
+  <text x="620" y="247" fill="#94a3b8" font-size="10">EU CDW vs US POS + card rules</text>
+
+  <rect x="608" y="264" width="194" height="32" rx="8" fill="#0e2928" stroke="#14b8a6"/>
+  <text x="620" y="284" fill="#5eead4" font-size="11" font-weight="700">uncounter recheck (price drops)</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="818" y1="190" x2="854" y2="190" stroke="#2dd4bf" stroke-width="2" marker-end="url(#arrowAccent)"/>
+
+  <!-- Step 4: Safe Checkout -->
+  <rect x="860" y="72" width="228" height="236" rx="12" fill="#161f2e" stroke="#2dd4bf" stroke-width="1.4"/>
+  <text x="876" y="98" fill="#2dd4bf" font-size="11" font-weight="700" letter-spacing="1">4. SAFE BROWSER CHECKOUT</text>
+
+  <rect x="876" y="114" width="196" height="54" rx="8" fill="#0f1622" stroke="#334155"/>
+  <text x="888" y="132" fill="#f8fafc" font-size="11.5" font-weight="700">Mode A: Member Portals</text>
+  <text x="888" y="147" fill="#94a3b8" font-size="10">Sixt / Europcar / Hertz / Avis</text>
+  <text x="888" y="160" fill="#fbbf24" font-size="10" font-weight="600">→ AUTH PAUSE (human signs in)</text>
+
+  <rect x="876" y="176" width="196" height="54" rx="8" fill="#0f1622" stroke="#334155"/>
+  <text x="888" y="194" fill="#f8fafc" font-size="11.5" font-weight="700">Mode B: Partner Portals</text>
+  <text x="888" y="209" fill="#94a3b8" font-size="10">Avis-FB / Europcar-FB / AutoEurope</text>
+  <text x="888" y="222" fill="#5eead4" font-size="10" font-weight="600">→ Inject AWD/Contract + Pref ID</text>
+
+  <rect x="876" y="238" width="196" height="56" rx="8" fill="#2a1215" stroke="#f43f5e"/>
+  <text x="888" y="257" fill="#fda4af" font-size="12" font-weight="700">HARD PAYMENT STOP</text>
+  <text x="888" y="272" fill="#fecdd3" font-size="10">Shows vehicle, total, cancel, CDW.</text>
+  <text x="888" y="285" fill="#fecdd3" font-size="10">Human pays &amp; clicks Confirm.</text>
+</svg>

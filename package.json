@@ -1,0 +1,41 @@
+{
+  "name": "uncounter",
+  "version": "1.0.0",
+  "description": "Car rental agent for people who hate rental counters",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "uncounter": "./bin/uncounter.js",
+    "car-rental": "./bin/uncounter.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dnovakovskiy/uncounter.git"
+  },
+  "homepage": "https://github.com/dnovakovskiy/uncounter#readme",
+  "bugs": {
+    "url": "https://github.com/dnovakovskiy/uncounter/issues"
+  },
+  "scripts": {
+    "start": "node ./bin/uncounter.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "uncounter",
+    "car-rental",
+    "agent-skills",
+    "ai-agent",
+    "travel",
+    "playwright",
+    "sixt",
+    "avis",
+    "hertz",
+    "europcar",
+    "autoeurope",
+    "kayak"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "playwright-core": "^1.58.2"
+  }
+}
