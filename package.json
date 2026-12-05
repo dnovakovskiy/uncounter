@@ -8,6 +8,19 @@
     "uncounter": "./bin/uncounter.js",
     "car-rental": "./bin/uncounter.js"
   },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "ROADMAP.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/dnovakovskiy/uncounter.git"
